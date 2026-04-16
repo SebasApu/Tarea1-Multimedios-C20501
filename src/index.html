@@ -1,0 +1,181 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Magazine Blog</title>
+
+  
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Playfair+Display:wght@700&family=Inter:wght@400;500;600;700&display=swap" rel="stylesheet">
+
+  
+  <link rel="stylesheet" href="assets/css/global.css">
+</head>
+<body>
+
+  
+  <header class="header">
+    <nav class="nav" aria-label="Menú principal">
+      <a href="#" class="logo">Magazine</a>
+      <ul class="nav-list">
+        <li><a href="#" class="nav-link">Home</a></li>
+        <li><a href="#" class="nav-link">Lifestyle</a></li>
+        <li><a href="#" class="nav-link">Travel</a></li>
+        <li><a href="#" class="nav-link">Health</a></li>
+        <li><a href="#" class="nav-link">Gaming</a></li>
+      </ul>
+    </nav>
+  </header>
+
+
+  <main class="main">
+
+   
+    <section class="top-cards" aria-label="Artículos destacados">
+      <article class="hero-card">
+        <img src="assets/images/montaña.avif" alt="Paisaje de montañas con lago">
+        <div class="hero-card-content">
+          <span class="tag tag-lifestyle">LIFESTYLE</span>
+          <h2 class="hero-card-title">The Most Popular Places to Visit in the World</h2>
+          <p class="hero-card-sub">Top Places</p>
+        </div>
+      </article>
+
+      <article class="hero-card">
+        <img src="assets/images/chicaYoga.avif" alt="Mujer haciendo yoga al aire libre">
+        <div class="hero-card-content">
+          <span class="tag tag-health">HEALTH</span>
+          <h2 class="hero-card-title">Does Exercise Help with your Productivity</h2>
+          <p class="hero-card-sub">Health Chat</p>
+        </div>
+      </article>
+
+      <article class="hero-card">
+        <img src="assets/images/controlConMoradp.avif" alt="Mano sosteniendo un mando de videojuegos">
+        <div class="hero-card-content">
+          <span class="tag tag-gaming">GAMING</span>
+          <h2 class="hero-card-title">Can Playing Video Games Help Reduce Stress?</h2>
+          <p class="hero-card-sub">Game Play</p>
+        </div>
+      </article>
+    </section>
+
+    
+    <div class="content">
+
+      <!-- Columna izquierda -->
+      <section class="articles" aria-label="Artículos">
+
+       
+        <article class="featured">
+          <img src="assets/images/vistaMar.avif" alt="Vista panorámica del mar">
+          <span class="category-label">TRAVEL</span>
+          <h2 class="featured-title">Where to Visit on Your Next Vacation</h2>
+          <p class="meta">Written by Jane Doe on December 02, 2019</p>
+          <p class="excerpt">There are thousands of places you can visit on your next vacation. In this post we'll show you the top destinations to consider for your next adventure...</p>
+          <a href="#" class="read-more">Continue Reading ↗</a>
+        </article>
+
+        
+        <div class="article-grid">
+          <article class="mini-article">
+            <img src="assets/images/fogata.avif" alt="Fogata con amigos reunidos">
+            <h3 class="mini-title">Time for the Beach and Friends</h3>
+            <p class="mini-excerpt">Many people live so close to amazing scenary, yet they rarely take... <a href="#" class="read-more">Continue Reading ↗</a></p>
+          </article>
+
+          <article class="mini-article">
+            <img src="assets/images/AtardecerMar.avif" alt="Atardecer sobre el mar">
+            <h3 class="mini-title">Are you Ready for an Experience?</h3>
+            <p class="mini-excerpt">Check out these awesome places you'll want to visit as you set your... <a href="#" class="read-more">Continue Reading ↗</a></p>
+          </article>
+
+          <article class="mini-article">
+            <img src="assets/images/mote.avif" alt="Paisaje natural">
+            <h3 class="mini-title">Take Me Back in Time</h3>
+            <p class="mini-excerpt">How nice would that be to go back in time and enjoy the youth... <a href="#" class="read-more">Continue Reading ↗</a></p>
+          </article>
+
+          <article class="mini-article">
+            <img src="assets/images/chicas%20pilates.avif" alt="Mujeres practicando pilates">
+            <h3 class="mini-title">Here are the Best Ways to Train</h3>
+            <p class="mini-excerpt">Learn about the best ways to train to get the most of your workout... <a href="#" class="read-more">Continue Reading ↗</a></p>
+          </article>
+        </div>
+
+      </section>
+
+      
+      <aside class="sidebar" aria-label="Barra lateral">
+
+      
+        <section class="newsletter">
+          <h3 class="widget-title">Subscribe to our Newsletter</h3>
+          <p class="newsletter-sub"><em>No Spam. Only one email per week.</em></p>
+          <form class="newsletter-form">
+            <input type="text" name="name" placeholder="First Name" required>
+            <input type="email" name="email" placeholder="Email Address" required>
+            <button type="submit" class="btn-subscribe">SUBSCRIBE</button>
+          </form>
+        </section>
+
+        
+        <section class="categories-widget">
+          <h3 class="widget-title">Categories</h3>
+          <ul class="categories-list">
+            <li><a href="#">Lifestyle</a><span>32</span></li>
+            <li><a href="#">Health</a><span>41</span></li>
+            <li><a href="#">Gaming</a><span>27</span></li>
+            <li><a href="#">Travel</a><span>21</span></li>
+            <li><a href="#">Food</a><span>15</span></li>
+            <li><a href="#">Business</a><span>28</span></li>
+          </ul>
+        </section>
+
+        
+        <section class="recent-widget">
+          <h3 class="widget-title">Recent Posts</h3>
+          <ul class="recent-list">
+            <li>
+              <img src="assets/images/monteEverest.avif" alt="Monte Everest nevado">
+              <div>
+                <h4>Top Destinations to Visit in the World</h4>
+                <time>January 02, 2021</time>
+              </div>
+            </li>
+            <li>
+              <img src="assets/images/gamer.avif" alt="Gamer con setup de computadora">
+              <div>
+                <h4>Experience the Future of the 3d Gaming Experience</h4>
+                <time>January 04, 2021</time>
+              </div>
+            </li>
+            <li>
+              <img src="assets/images/monteRoraima.avif" alt="Monte Roraima al atardecer">
+              <div>
+                <h4>Take a Trip to The End of The World</h4>
+                <time>January 05, 2021</time>
+              </div>
+            </li>
+          </ul>
+        </section>
+
+      </aside>
+    </div>
+
+ 
+    <div class="load-more-wrap">
+      <button class="load-more">LOAD MORE ARTICLES</button>
+    </div>
+
+  </main>
+
+ 
+  <footer class="footer">
+    <p>&copy; 2025 Magazine. All rights reserved.</p>
+  </footer>
+
+</body>
+</html>
